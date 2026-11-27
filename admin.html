@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin · TREXHUB</title>
+<link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script>
+</head>
+<body><main>
+<section class="panel">
+<h1>Quản trị TREXHUB</h1>
+<a href="/dashboard.html">← Dashboard</a>
+<p id="msg"></p>
+<h2>Quản lý tài khoản</h2><div id="users">Loading...</div>
+</section>
+<section class="panel">
+<h2>Discord Webhook theo boss</h2>
+<p class="muted">Chỉ Owner được xem và cập nhật. URL đã lưu không hiển thị lại; để thay URL, nhập URL mới. Để xóa cấu hình của boss, bật ô Xóa rồi lưu.</p>
+<div id="webhookStatus" class="muted">Đang tải trạng thái...</div>
+<div id="webhookFields"></div>
+<button type="button" onclick="saveWebhooks()">Lưu cấu hình Webhook</button>
+</section>
+</main><script>window.addEventListener("load",()=>{loadUsers();loadWebhooks();});</script></body></html>
